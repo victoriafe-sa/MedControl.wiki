@@ -60,3 +60,16 @@ O preenchimento de todos os campos obrigatórios é necessário para salvar o ca
 Somente administradores têm permissão para realizar registros de médicos.
 
 A senha inicial deve seguir política mínima de segurança (8 caracteres, letras e números).
+
+7. Estrutura de dados
+
+Médico {
+   id_médico: int (PK)
+   nome: varchar(45)
+   cpf: char(12)
+   crm: varchar(15)
+   especialidade: varchar(45)
+   telefone: char(11)
+   dataNascimento: date
+   uf_CRM char(2)
+}
