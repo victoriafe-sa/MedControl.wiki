@@ -59,17 +59,3 @@ O preenchimento de todos os campos obrigatórios é necessário para salvar o ca
 Somente administradores têm permissão para realizar registros de médicos.
 
 A senha inicial deve seguir política mínima de segurança (8 caracteres, letras e números).
-
-7. Estrutura de Dados (Cadastro do Médico)
-Médico {
-   id_médico: inteiro (PK)
-   nome: texto (100)
-   cpf: texto (11)
-   crm: texto (15)
-   especialidade: texto (50)
-   telefone: texto (15)
-   email: texto (100)
-   unidade_saude: texto (100)
-   status: texto (Ativo/Inativo)
-   data_cadastro: data/hora
-}
