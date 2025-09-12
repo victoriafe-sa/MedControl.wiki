@@ -1,6 +1,7 @@
 RF03 - Registro de Médicos
 Caso de Uso
 
+<img width="768" height="127" alt="diagrama_registro_medicos (1)" src="https://github.com/user-attachments/assets/20aa4588-d51d-4207-bdea-04486385185b" />
 
 
 1. Visão Geral
